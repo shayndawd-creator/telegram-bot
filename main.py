@@ -34,10 +34,8 @@ BAD_WORDS = [
 "جنده",
 ]
 
-async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
-await update.message.reply_text(
-"سلام 👋 ربات فعاله و آماده به کاره."
-)
+async def start(update, context):
+await update.message.reply_text("سلام. 🖐️ ربات فعاله و آماده به کاره.")
 
 async def welcome(update: Update, context: ContextTypes.DEFAULT_TYPE):
 for member in update.message.new_chat_members:
