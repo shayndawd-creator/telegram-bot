@@ -31,7 +31,7 @@ BAD_WORDS = [
 "لاشی",
 "کونی",
 "کصخل",
-"جنده",
+"جنده",]
   async def start(update, context):
 await update.message.reply_text("سلام. 🖐️ ربات فعاله و آماده به کاره.")
 
